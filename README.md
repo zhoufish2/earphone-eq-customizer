@@ -2,7 +2,7 @@
 
 一款面向 Windows 10/11 的**通用蓝牙耳机全局 10 段 EQ & 3D 声场调音台**，底层基于零延迟 [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) 驱动引擎。
 
-- 自动识别电脑上已配对/已连接的**任意蓝牙耳机**（直接以你的 Windows 蓝牙设备名称命名，如 `WH-1000XM3`、`AirPods Pro`、`Bose QC` 等，也可选支持 USB 耳机）。
+- 自动识别电脑上已配对/已连接的**任意蓝牙耳机**（直接以你的 Windows 蓝牙设备名称命名，如 `AirPods Pro`、`Bose QC` 等，也可选支持 USB 耳机）。
 - 基于 Windows 音频端点 **GUID (`Device: {guid}`)** 实现严格多设备隔离——中文名、特殊字符、Emoji 蓝牙名都能 100% 精准匹配，**不同耳机自动走各自专属调音，电脑外放扬声器零干扰**。
 - 安装一次后**无需开机自启调音台窗口**，Equalizer APO 会随 Windows 音频服务自动在后台零延迟生效。
 
