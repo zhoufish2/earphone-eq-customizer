@@ -1,0 +1,12 @@
+# Build & Packaging artifacts
+build/
+dist/
+release/
+redist/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+state.json
+active_eq.txt
+*.tmp
